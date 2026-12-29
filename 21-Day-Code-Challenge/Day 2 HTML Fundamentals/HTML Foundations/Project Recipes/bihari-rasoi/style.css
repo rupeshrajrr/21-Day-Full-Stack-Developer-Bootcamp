@@ -2,8 +2,16 @@ body {
     background-color: #fff8e7;
     color: #3b2a1a;
     font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
 }
 
 h1 {
     color: #b5451b;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 12px;
 }
